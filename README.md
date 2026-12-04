@@ -52,7 +52,7 @@ Running the notebook end to end takes about 10 minutes on a laptop and regenerat
 
 ## Deployment
 
-Live app: *add your Streamlit Community Cloud link here*
+Live app: https://hidden-stockouts-cw.streamlit.app/
 
 ## Licence
 

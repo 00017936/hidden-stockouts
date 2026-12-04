@@ -1,0 +1,11 @@
+,missing_count,missing_pct,zero_count,file
+Is Return,0,0.0,118260.0,sales
+Reason of Return,125751,100.0,0.0,sales
+Qty Sold,0,0.0,2.0,sales
+Sales Amount,0,0.0,9.0,sales
+Cogs,0,0.0,2.0,sales
+Qty on hand,0,0.0,13869.0,stock
+Stocks Selling Amount,0,0.0,13869.0,stock
+Cost of Stocks,0,0.0,362.0,stock
+Stock Unit Selling Price,0,0.0,13869.0,stock
+Stock Unit Cost Price,0,0.0,13869.0,stock

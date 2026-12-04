@@ -1,0 +1,9 @@
+step,value
+Raw sales rows,125751
+Raw stock rows,284755
+Sales rows removed as errors,9
+Stock prices recorded as 0 set to missing,13869
+Open-ended stock records (9999-12-31) replaced,22701
+Sales with no valid stock record after join,33157
+Weekly snapshot rows (modelling table),271625
+Positive cases (record went negative within 14 days),412

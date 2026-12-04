@@ -1,0 +1,13 @@
+params,mean_test_score,std_test_score,model
+{'model__C': 0.01},0.021596209186145073,0.014550933413846768,Logistic Regression
+{'model__C': 0.1},0.013224257116058714,0.004143495547594593,Logistic Regression
+{'model__C': 10.0},0.011059809015440396,0.0033953571121078,Logistic Regression
+{'model__C': 1.0},0.011036931173843667,0.003402298065312827,Logistic Regression
+"{'model__max_depth': 12, 'model__min_samples_leaf': 10}",0.023848990471607576,0.013619108355778531,Random Forest
+"{'model__max_depth': 12, 'model__min_samples_leaf': 50}",0.02373665297129207,0.0154566752997893,Random Forest
+"{'model__max_depth': 6, 'model__min_samples_leaf': 10}",0.017156974005044293,0.010673643204329482,Random Forest
+"{'model__max_depth': 6, 'model__min_samples_leaf': 50}",0.014408676994951573,0.007840732122961519,Random Forest
+"{'model__learning_rate': 0.03, 'model__max_depth': 3}",0.017145715812581713,0.01197050157921908,XGBoost
+"{'model__learning_rate': 0.1, 'model__max_depth': 3}",0.01250430777592964,0.008321581351331915,XGBoost
+"{'model__learning_rate': 0.03, 'model__max_depth': 5}",0.010305298559250211,0.0031634610338850135,XGBoost
+"{'model__learning_rate': 0.1, 'model__max_depth': 5}",0.005857983702589766,0.0026951027453045095,XGBoost

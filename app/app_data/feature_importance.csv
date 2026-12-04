@@ -1,0 +1,63 @@
+,importance
+num__stock_on_hand,0.520537076469178
+cat__category_Scholar Footwear Sandals,0.3564837473634764
+num__stores_selling_product_28d,0.2733646832795615
+cat__category_Scholar Footwear Flight Classic,0.209929494654484
+num__unit_price,0.19657676916866185
+cat__category_Scholar Footwear Retro Legend,0.16565354218789868
+num__product_errors_90d,0.16265593407869
+num__units_7d,0.13521559227085858
+num__days_in_current_record,0.12304429912981228
+cat__category_Scholar Footwear Trailblazer,0.11494914707303248
+cat__category_Scholar Footwear Court Casual,0.11104702967461409
+cat__category_Junior Apparel Crop Pants,0.10186999367826696
+num__records_90d,0.0975699697975072
+num__category_errors_90d,0.09649890532911422
+num__sales_without_record_56d,0.0944321170335025
+num__own_past_errors,0.09002568362512042
+cat__category_Junior Apparel Crew Tees,0.08981186314516719
+num__units_28d,0.08919113058233386
+cat__stock_status_Markdown Tier 1,0.08494233066481216
+num__product_units_28d_all_stores,0.08427388147993484
+cat__category_Scholar Footwear Modern Legend,0.08137979663283039
+num__units_90d,0.06790446250567377
+num__price_vs_max,0.06612960930072447
+cat__category_Junior Apparel Printed Tees,0.0635960604992669
+num__units_per_stock,0.05971205893155097
+cat__category_Femme Footwear Flight Classic,0.05750572040690801
+num__sales_at_zero_stock_56d,0.051363347018610665
+num__store_errors_28d,0.04612850338429685
+num__store_units_28d,0.042938893712287866
+num__selling_days_28d,0.042295342337632554
+cat__category_Junior Apparel Cozy Trousers,0.04042919577083631
+cat__category_Femme Footwear Court Casual,0.03409147859879875
+num__units_56d,0.0313050100183111
+cat__division_Junior Apparel,0.030478625667559767
+cat__category_Scholar Footwear Boot Collection,0.029343874306302878
+cat__category_Scholar Footwear Trainer,0.028230684612282703
+cat__division_Scholar Footwear,0.027198784271681282
+num__days_since_last_sale,0.024667585931865348
+cat__category_Junior Apparel Gift Bundles,0.02344409324992296
+cat__stock_status_Full Price,0.021575350763986773
+num__store_errors_90d,0.02089933870197767
+cat__category_Scholar Footwear Hardcourt,0.020808352001232086
+cat__category_Junior Apparel Trousers,0.018894056527752744
+num__stock_increases_90d,0.01846739038370615
+cat__stock_status_Markdown Tier 2,0.018292423046032753
+num__missingindicator_price_vs_max,0.01813575639021576
+num__missingindicator_unit_price,0.01813575639021576
+cat__category_Junior Apparel Denim Classics,0.014508745617197045
+cat__category_Femme Footwear Trailblazer,0.014211964498132506
+num__non_full_price_share_56d,0.014010291214970423
+cat__category_Femme Footwear Boot Collection,0.013972895571046038
+cat__category_Scholar Footwear Canvas Styles,0.01233544348090717
+cat__division_Femme Footwear,0.01087500485985956
+num__stock_decreases_90d,0.008772513631000008
+cat__category_Femme Footwear Modern Legend,0.007567909567537277
+cat__category_Junior Apparel Miscellany,0.004842544832321206
+cat__category_Femme Footwear Retro Legend,0.004732258453623185
+cat__category_Junior Apparel Light Shells,0.0038895405819988284
+cat__category_Junior Apparel Outer Shells,0.003076074178163666
+cat__category_Junior Apparel Cozy Pullovers,0.0029514340582665823
+cat__stock_status_Clearance,0.0017278482245440497
+num__returns_28d,0.0010934484279765668
